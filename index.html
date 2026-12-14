@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meivel S portfolio</title>
+<meta name="claude:search" content="A one-page professional portfolio for a CPC-certified medical coder moving into a coding quality analyst role. It shows a career timeline, coding specialties with worked sample scenarios, a quality review method, skills and contact details. Deep teal page with a drawn medical chart under audit, like a personal resume website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1a1f);--ink:light-dark(#101418,#e8eef0);--mute:light-dark(#4a5961,#9fb0b7);--deep:#0f4c5c;--deep2:light-dark(#e7f1f3,#12323b);--acc:#ff6b4a;--line:light-dark(#d5e0e3,#24414a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:800;margin-bottom:12px}
+h3{font-size:19px;font-weight:700}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;gap:20px;min-height:56px;flex-wrap:wrap}
+nav b{font-weight:800;margin-right:auto}
+nav .scroll{display:flex;gap:18px;overflow-x:auto}
+nav .scroll a{flex:none;text-decoration:none;font-size:15px;opacity:.9;padding:12px 0}
+nav .scroll a:hover,nav .scroll a:focus-visible{opacity:1;text-decoration:underline}
+.hero{background:var(--deep);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);font-weight:800;line-height:1.02}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:700;margin:12px 0 18px;color:#ffd2c7}
+.hero p{color:#d9e8ec;font-size:17px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid #fff}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#1b0b06}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.art svg{width:100%;height:auto;display:block}
+.stats{background:var(--deep2)}
+.stats .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stat strong{display:block;font-size:clamp(34px,4.6vw,52px);font-weight:800;color:var(--deep);line-height:1}
+:root[data-theme=dark] .stat strong{color:#7fc7d6}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .stat strong{color:#7fc7d6}}
+.stat span{color:var(--mute);font-size:15px}
+.tl{margin-top:24px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:16px;align-items:center}
+.row .who b{display:block}
+.row .who small{color:var(--mute);font-size:14px}
+.track{position:relative;height:34px;background:var(--deep2);border-radius:6px}
+.bar{position:absolute;top:0;bottom:0;background:var(--deep);border-radius:6px;color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden}
+.bar.now{background:var(--acc);color:#1b0b06}
+.years{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:16px;margin-top:6px;color:var(--mute);font-size:13px}
+.years div{display:flex;justify-content:space-between}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.case{border-top:4px solid var(--deep);padding-top:16px}
+.case p{font-size:15.5px;color:var(--mute)}
+.codes{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.codes li{display:grid;grid-template-columns:minmax(0,92px) minmax(0,1fr);gap:10px;font-size:15px;align-items:baseline}
+.codes code{font:700 15px/1.3 Manrope,sans-serif;background:var(--deep2);padding:3px 8px;border-radius:5px;text-align:center}
+.note{font-size:13px;color:var(--mute);margin-top:18px}
+.qa{background:var(--deep);color:#fff}
+.qa p{color:#d9e8ec}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:26px;counter-reset:s}
+.step{position:relative;padding:0 14px 0 0}
+.step .dot{width:44px;height:44px;border-radius:50%;background:var(--acc);color:#1b0b06;font-weight:800;display:grid;place-items:center;font-size:18px;position:relative;z-index:1}
+.step:not(:last-child)::after{content:"";position:absolute;left:44px;right:0;top:21px;height:3px;background:#3f7d8c}
+.step h3{margin:14px 0 6px;font-size:17px}
+.step p{font-size:15px}
+.skills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 40px;margin-top:20px}
+.skills h3{margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1.5px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14.5px}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:20px}
+.cred{background:var(--deep2);padding:22px;border-radius:10px}
+.cred strong{display:block;font-size:22px;font-weight:800;margin-bottom:4px}
+.cred span{color:var(--mute)}
+footer{background:var(--acc);color:#1b0b06}
+footer .in{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:flex-end;justify-content:space-between}
+footer h2{margin:0}
+footer .c{font-size:18px;font-weight:700;display:grid;gap:4px}
+@media(max-width:900px){.hero .in{grid-template-columns:minmax(0,1fr)}.art{max-width:520px}.cases{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);gap:18px}.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 14px}.step h3{margin-top:8px}.step p{grid-column:2}.step:not(:last-child)::after{left:21px;top:44px;bottom:-18px;right:auto;width:3px;height:auto}}
+@media(max-width:640px){.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}.row,.years{grid-template-columns:minmax(0,1fr);gap:6px}.years>span{display:none}.skills,.creds{grid-template-columns:minmax(0,1fr)}nav .scroll{width:100%}}
+</style>
+</head>
+<body>
+<nav><div class="in"><b>Meivel S</b><div class="scroll"><a href="#experience">Experience</a><a href="#work">Coding work</a><a href="#quality">Quality approach</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="band hero"><div class="in">
+ <div>
+  <h1>Meivel S</h1>
+  <div class="role">Medical Coder, CPC · Aspiring Coding Quality Analyst</div>
+  <p>I've spent 5.2 years in healthcare revenue cycle coding, currently at R1 RCM. I code ambulance, outpatient E/M and inpatient records using ICD-10-CM, CPT and HCPCS Level II.</p>
+  <p>Because I trained as a nurse (B.Sc. Nursing), I read charts the way clinicians write them. That helps me spot what the documentation supports, what it doesn't, and when to query the provider.</p>
+  <div class="cta"><a class="btn p" href="#contact">Contact me</a><a class="btn" href="#work">See sample coding work</a></div>
+ </div>
+ <div class="art" aria-label="Drawing of a patient chart being audited: codes with check marks and one flagged for review">
+  <svg viewBox="0 0 520 440" role="img">
+   <ellipse cx="270" cy="420" rx="200" ry="14" fill="#0a3743"/>
+   <rect x="98" y="38" width="320" height="372" rx="16" fill="#0a3743"/>
+   <rect x="88" y="26" width="320" height="372" rx="16" fill="#ffffff"/>
+   <rect x="88" y="26" width="320" height="372" rx="16" fill="none" stroke="#cfe0e4" stroke-width="2"/>
+   <rect x="198" y="10" width="100" height="34" rx="8" fill="#c9d6da"/>
+   <rect x="198" y="10" width="100" height="14" rx="7" fill="#e6eef0"/>
+   <circle cx="248" cy="27" r="6" fill="#8aa1a8"/>
+   <text x="112" y="78" font-family="Manrope,sans-serif" font-weight="800" font-size="17" fill="#0f4c5c">Encounter review</text>
+   <rect x="112" y="90" width="180" height="7" rx="3" fill="#dbe6e9"/>
+   <rect x="112" y="104" width="240" height="7" rx="3" fill="#dbe6e9"/>
+   <rect x="112" y="118" width="150" height="7" rx="3" fill="#dbe6e9"/>
+   <g font-family="Manrope,sans-serif" font-weight="700" font-size="15">
+    <rect x="112" y="148" width="272" height="44" rx="8" fill="#e7f1f3"/><text x="126" y="176" fill="#101418">ICD-10-CM</text><text x="236" y="176" fill="#0f4c5c">A41.51</text>
+    <circle cx="362" cy="170" r="12" fill="#0f4c5c"/><path d="M356 170l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="112" y="202" width="272" height="44" rx="8" fill="#e7f1f3"/><text x="126" y="230" fill="#101418">CPT</text><text x="236" y="230" fill="#0f4c5c">99214</text>
+    <circle cx="362" cy="224" r="12" fill="#0f4c5c"/><path d="M356 224l4 4 8-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="112" y="256" width="272" height="44" rx="8" fill="#fff1ed" stroke="#ff6b4a" stroke-width="2"/><text x="126" y="284" fill="#101418">HCPCS</text><text x="236" y="284" fill="#c2401f">A0427-RH</text>
+    <circle cx="362" cy="278" r="12" fill="#ff6b4a"/><text x="357" y="284" fill="#1b0b06" font-size="16" font-weight="800">?</text>
+   </g>
+   <rect x="112" y="318" width="210" height="7" rx="3" fill="#dbe6e9"/>
+   <rect x="112" y="332" width="170" height="7" rx="3" fill="#dbe6e9"/>
+   <rect x="112" y="346" width="230" height="7" rx="3" fill="#dbe6e9"/>
+   <g transform="translate(300 300) rotate(-28)">
+    <rect x="0" y="0" width="150" height="18" rx="3" fill="#ffb3a1"/>
+    <rect x="0" y="0" width="150" height="7" rx="3" fill="#ffd2c7"/>
+    <path d="M150 0l26 9-26 9z" fill="#f3d7b6"/><path d="M168 6l8 3-8 3z" fill="#101418"/>
+    <rect x="-18" y="0" width="22" height="18" rx="4" fill="#ff6b4a"/>
+   </g>
+   <g transform="translate(400 70)">
+    <rect x="0" y="0" width="104" height="40" rx="20" fill="#ff6b4a"/>
+    <text x="52" y="26" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="15" fill="#1b0b06">Query</text>
+    <path d="M18 38l-8 14 20-12z" fill="#ff6b4a"/>
+   </g>
+  </svg>
+ </div>
+</div></header>
+
+<section class="band stats" aria-label="At a glance"><div class="in">
+ <div class="stat"><strong>5.2</strong><span>years in medical coding</span></div>
+ <div class="stat"><strong>4</strong><span>RCM organisations</span></div>
+ <div class="stat"><strong>3</strong><span>specialties: ambulance, outpatient E/M, inpatient</span></div>
+ <div class="stat"><strong>CPC</strong><span>AAPC certified, Oct 2025</span></div>
+</div></section>
+
+<section class="band" id="experience"><div class="in">
+ <h2>Four organisations, one steady line of coding work</h2>
+ <p>I started at Technosoft Global Services in July 2021 and have been at R1 RCM since December 2025.</p>
+ <div class="tl" id="tl"></div>
+ <div class="years" aria-hidden="true"><span></span><div><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
+</div></section>
+
+<section class="band" id="work" style="padding-top:0"><div class="in">
+ <h2>How I code each specialty</h2>
+ <p>Here is one sample scenario for each specialty I work in, with the codes I would assign and why.</p>
+ <div class="cases" id="cases"></div>
+ <p class="note">These are teaching examples I wrote to show my method. They contain no patient data and are not taken from real charts.</p>
+</div></section>
+
+<section class="band qa" id="quality"><div class="in">
+ <h2>My quality review method</h2>
+ <p>Here are the steps I follow on every chart, whether it's my own coding or a peer's work I'm reviewing as QA.</p>
+ <div class="steps" id="steps"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="in">
+ <h2>Skills</h2>
+ <div class="skills" id="sk"></div>
+</div></section>
+
+<section class="band stats"><div class="in" style="display:block">
+ <h2>Certification and education</h2>
+ <div class="creds">
+  <div class="cred"><strong>Certified Professional Coder (CPC)</strong><span>AAPC · October 2025</span></div>
+  <div class="cred"><strong>B.Sc. Nursing</strong><span>Vinayaka Missions Annapoorana College of Nursing, Salem · 2019</span></div>
+ </div>
+</div></section>
+
+<footer class="band" id="contact"><div class="in">
+ <div><h2>Let's talk about a QA role</h2><p style="margin-top:10px">Salem, Tamil Nadu · I speak English and Tamil</p></div>
+ <div class="c"><a href="mailto:meivel2416@gmail.com">meivel2416@gmail.com</a><a href="tel:+918248414834">+91 82484 14834</a></div>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const start=new Date(2021,0,1),end=new Date(2027,0,1),span=end-start;
+const pct=d=>((d-start)/span*100).toFixed(2);
+const jobs=[
+ ["R1 RCM","Dec 2025 – Present",new Date(2025,11,29),new Date(2026,11,14),true],
+ ["Global Healthcare Services","Dec 2024 – Dec 2025",new Date(2024,11,1),new Date(2025,11,1)],
+ ["Vee Technologies","Feb 2024 – Dec 2024",new Date(2024,1,6),new Date(2024,11,1)],
+ ["Technosoft Global Services","Jul 2021 – Jan 2024",new Date(2021,6,21),new Date(2024,0,31)]
+];
+document.getElementById('tl').innerHTML=jobs.map(([n,r,a,b,now])=>`<div class="row"><div class="who"><b>${esc(n)}</b><small>Medical Coder · ${esc(r)}</small></div><div class="track"><div class="bar${now?' now':''}" style="left:${pct(a)}%;width:${(pct(b)-pct(a)).toFixed(2)}%">${now?'Now':''}</div></div></div>`).join('');
+
+const cases=[
+ ["Ambulance","Emergency ALS transport","A patient with sudden chest pain is taken by ambulance from home to the hospital, 12 miles away. Paramedics place an IV and run cardiac monitoring.",
+  [["A0427","ALS1 emergency: an ALS assessment or intervention was given on an emergency response"],["A0425 ×12","Ground mileage, one unit per loaded statute mile"],["RH","Origin and destination modifier: residence to hospital"],["R07.9","Chest pain, used to show medical necessity for the transport"]]],
+ ["Outpatient E/M","Established patient visit","The patient is seen for type 2 diabetes and hypertension, both stable. The provider reviews labs and adjusts a prescription.",
+  [["99214","Moderate MDM: two stable chronic illnesses, plus prescription drug management"],["E11.9","Type 2 diabetes mellitus without complications"],["I10","Essential (primary) hypertension"],["-25","Added only if a separately identifiable procedure is done at the same visit"]]],
+ ["Inpatient","Sepsis from a urinary infection","The patient is admitted with sepsis, and the provider documents a urinary tract infection caused by E. coli as the source.",
+  [["A41.51","Sepsis due to E. coli, the principal diagnosis under the sepsis guidelines"],["N39.0","Urinary tract infection, coded as the localized infection"],["Check","Query the provider if severe sepsis or organ dysfunction is suggested but not documented"]]]
+];
+document.getElementById('cases').innerHTML=cases.map(([t,s,d,c])=>`<article class="case"><h3>${esc(t)}: ${esc(s)}</h3><p style="margin-top:8px">${esc(d)}</p><ul class="codes">${c.map(([k,v])=>`<li><code>${esc(k)}</code><span>${esc(v)}</span></li>`).join('')}</ul></article>`).join('');
+
+const steps=[
+ ["Read the full record","Read the full record, not just the summary: HPI, orders, results, the provider's notes and the discharge summary."],
+ ["Match codes to documentation","Make sure every code is supported in writing, with nothing added and nothing missed."],
+ ["Apply the rules","Check the official guidelines, NCCI edits, modifiers and payer policy."],
+ ["Query, don't assume","When documentation is unclear or conflicting, send the provider a compliant, non-leading query."],
+ ["Close the loop","Record the error type and share trends and guideline updates with the team."]
+];
+document.getElementById('steps').innerHTML=steps.map(([h,p],i)=>`<div class="step"><div class="dot">${i+1}</div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+
+const sk=[
+ ["Code sets",["ICD-10-CM","CPT","HCPCS Level II","Modifiers","NCCI edits (PTP and MUE)"]],
+ ["Specialties",["Ambulance coding","Outpatient E/M (MDM and time)","Inpatient coding","AMA E/M guidelines"]],
+ ["Quality and compliance",["Documentation review","Provider queries","Coding audits","Official coding guidelines","Medical necessity","HIPAA","Coder training and mentoring"]],
+ ["Clinical and tools",["Medical terminology","Anatomy and physiology","EHR / EMR systems","Client encoder platforms","MS Excel, Word, PowerPoint"]]
+];
+document.getElementById('sk').innerHTML=sk.map(([h,t])=>`<div><h3>${esc(h)}</h3><div class="tags">${t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
